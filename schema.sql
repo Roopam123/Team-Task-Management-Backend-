@@ -1,0 +1,17 @@
+CREATE TABLE tasks (
+    id SERIAL PRIMARY KEY,
+
+    title VARCHAR(150) NOT NULL,
+
+    description TEXT NOT NULL,
+
+    status VARCHAR(20) NOT NULL,
+
+    priority VARCHAR(20) NOT NULL,
+
+    due_date DATE NOT NULL,
+
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
